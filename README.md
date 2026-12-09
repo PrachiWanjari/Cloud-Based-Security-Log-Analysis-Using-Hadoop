@@ -261,6 +261,6 @@ This project is developed for educational and cybersecurity research purposes. I
 
 ## Author
 
-**Shravani Aney**
+**Prachi Wanjari**
 
-[GitHub](https://github.com/AneyShravani)
+[GitHub](https://github.com/PrachiWanjari)
